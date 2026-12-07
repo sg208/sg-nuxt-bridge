@@ -1,4 +1,4 @@
-# conventions.md <!-- enggflo -->
+# conventions.md
 
 - SCOPE: implicit conventions only. Formatting + lint rules → `eslint.config.mjs` (`@nuxt/eslint`) + Prettier (`pnpm lint`).
 
@@ -13,7 +13,7 @@
 
 ## Style
 
-- MUST: UI copy via `$t()` / `t()` keys in `i18n/locales/en.json`; no hardcoded strings in templates (known gaps tracked in `.enggflo/brain.md`).
+- MUST: UI copy via `$t()` / `t()` keys in `i18n/locales/en.json`; no hardcoded strings in templates (known gaps tracked in the local decisions log).
 - MUST: page title via `useHead({ title: computed(() => t(...)) })` (e.g. `app/pages/privacy.vue`).
 - MUST: colours via CSS tokens from `app/assets/css/tailwind.css`, never raw hex in components.
 - MUST: one root element per page (`pageTransition`, `nuxt.config.ts:9`).
