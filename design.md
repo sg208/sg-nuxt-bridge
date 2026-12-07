@@ -1,4 +1,4 @@
-# design.md <!-- enggflo -->
+# design.md
 
 ## Architecture
 
